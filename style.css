@@ -75,3 +75,16 @@
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
  .reveal{opacity:1;transform:none}
 }
+
+/* Keep the floating animation while applying scroll/pointer response */
+@keyframes mascotFloat{
+  0%,100%{transform:translateY(var(--scroll-rise,0)) rotateY(calc(-5deg + var(--scroll-tilt,0deg) + var(--pointer-x,0deg))) rotateX(var(--pointer-y,0deg))}
+  50%{transform:translateY(calc(-12px + var(--scroll-rise,0))) rotateY(calc(5deg + var(--scroll-tilt,0deg) + var(--pointer-x,0deg))) rotateX(var(--pointer-y,0deg))}
+}
+@media(max-width:650px){
+ .robot{transform-origin:center}
+ @keyframes mascotFloat{
+  0%,100%{transform:translateY(var(--scroll-rise,0)) scale(.88) rotateY(calc(-5deg + var(--scroll-tilt,0deg)))}
+  50%{transform:translateY(calc(-12px + var(--scroll-rise,0))) scale(.88) rotateY(calc(5deg + var(--scroll-tilt,0deg)))}
+ }
+}
