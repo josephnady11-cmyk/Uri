@@ -1,19 +1,28 @@
-# URI AI Studio — starter website
+# URI AI — AI & Digital Creative Studio
 
-A responsive bilingual (Arabic/English) static website starter for URI AI.
-
-## Run locally
-Open `index.html` in a browser, or serve this folder with any static web server.
+Responsive bilingual Arabic/English static website for URI AI.
 
 ## Included
-- RTL Arabic and LTR English toggle
-- Responsive dark visual identity using URI AI palette
-- Home, About, Services, Portfolio, Why URI AI, FAQ and Contact sections
-- Demo project card for MEZO MEE and clearly labelled concept work
-- Front-end project request form with optional file input
+- Arabic RTL / English LTR language switch.
+- Premium black, lime and electric-blue visual identity.
+- CSS-built temporary robot mascot with subtle scroll and pointer response.
+- Animated service cards and scroll-reveal sections.
+- Portfolio category filters for websites, branding, AI video and QR menus.
+- Project enquiry form that opens WhatsApp with a prefilled message.
+- Mobile navigation, keyboard focus styles and reduced-motion support.
+- Basic SEO metadata, social sharing metadata and ProfessionalService structured data.
 
-## Important before launch
-This is the first front-end milestone, not a production-connected system.
-The request form currently does not send or store data. File attachments, request IDs/status tracking, admin login, database, secure uploads, backups, payment processing and email notifications require a backend and hosting configuration.
-Replace the CSS mascot concept with the approved official URI AI mascot reference artwork before publishing.
-Add verified business contact details and genuine testimonials only.
+## WhatsApp enquiry flow
+The form opens WhatsApp for **201273592305** with the submitted text. No enquiry is stored in a database. If a visitor selects files, they must attach/send them manually inside the WhatsApp conversation; browser form attachments are not uploaded automatically.
+
+## Portfolio accuracy
+Portfolio tiles are clearly marked as concept/demo examples. Replace them with approved real project media and descriptions when available. Do not add invented client testimonials.
+
+## Mascot
+The current mascot is a CSS illustration, not the final approved mascot artwork. Replace it with the official URI AI robot reference image when the image asset is uploaded to the repository.
+
+## Deploy
+This is a static site and can be deployed on Vercel with Framework Preset **Other** and no build command. Changes pushed to the connected GitHub branch should trigger a deployment.
+
+## Scope
+No database, admin dashboard, user accounts, payment processing, file storage or backend are included.
